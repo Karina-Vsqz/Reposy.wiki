@@ -4,14 +4,6 @@ Bienvenido a la Wiki de Pizzeria Asuncion, la wiki del repositorio nos ayuda a c
 
 ![Imagen1](https://github.com/Karina-Vsqz/Reposy/blob/master/imagen_wiki/Imagen1.jpg)
 
-*Links*
-
-[Servidor de Alojamiento](https://dashboard.heroku.com/apps/oaxacaqueando/deploy/github "Servidor Para desplegar")
-
-[App Desplegada](https://oaxacaqueando.herokuapp.com/ "Aplicación Desplegada")
-
-[Tablero Kanbans en GitHub](https://github.com/Christopherg2/Oaxaqueando "Tablero Kanbans")
-
 ___
 ### Integrantes del equipo
 
