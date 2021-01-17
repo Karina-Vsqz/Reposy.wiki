@@ -2,9 +2,8 @@
 
 Bienvenido a la Wiki de Pizzeria Asuncion, la wiki del repositorio nos ayuda a compartir contenido en forma completa acerca de nuestro proyecto, como por ejemplo cómo usarlo, cómo ha sido diseñado o sus principios básicos. 
 
-![Oaxaqueando](https://user-images.githubusercontent.com/62117067/100479481-fe614980-30b3-11eb-9b72-2d79d3b12eec.png)
-![IMG-20201207-WA0025](https://user-images.githubusercontent.com/65927298/101389901-b4cce780-3887-11eb-80bc-270c57be68d5.jpg)
-___
+![Imagen1](https://github.com/Karina-Vsqz/Reposy/blob/master/imagen_wiki/Imagen1.jpg)
+
 *Links*
 
 [Servidor de Alojamiento](https://dashboard.heroku.com/apps/oaxacaqueando/deploy/github "Servidor Para desplegar")
