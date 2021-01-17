@@ -1,0 +1,2 @@
+![Oaxaqueando](https://github.com/Karina-Vsqz/Reposy/blob/master/imagen_wiki/Imagen2.png)
+![IMG-20201207-WA0025](https://user-images.githubusercontent.com/65927298/101389901-b4cce780-3887-11eb-80bc-270c57be68d5.jpg)
