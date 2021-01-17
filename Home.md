@@ -10,10 +10,10 @@ ___
  | **Nombre** | **Rol** | 
   |------------|-----|
   |@DamGL| Lider del Proyecto :+1:
-  |@AxayacatlS     |Programador y Analista :computer: :question:
-  |@Karina-Vsqz | Analista :dizzy:
-  |@LuisGerardo814| Programador  :mag:
-  |@Danae| Programador  :mag:
+  |@AxayacatlS     |Programador :computer:
+  |@LuisGerardo814| Programador  :computer:
+  |@Danae| Programador  :computer:
+  |@Karina-Vsqz | Analista :mag:
   |@Adrián González-17| Programador :mag:
   
 ___
