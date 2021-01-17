@@ -9,12 +9,13 @@ ___
 
  | **Nombre** | **Rol** | 
   |------------|-----|
-  |@NataliaSantiago| Lider del Proyecto :+1:
-  |@ObedG      |Programador y Analista :computer: :question:
-  |@Litzy-12 | Diseñadora :dizzy:
-  |@Christoherg2| Tester :mag:
+  |@DamGL| Lider del Proyecto :+1:
+  |@AxayacatlS     |Programador y Analista :computer: :question:
+  |@Karina-Vsqz | Analista :dizzy:
+  |@LuisGerardo814| Programador  :mag:
+  |@Danae| Programador  :mag:
+  |@Adrián González-17| Programador :mag:
+  
 ___
-
-> **La calidad de un producto es lo que el consumidor final percibirá, un producto de mala calidad será mucho menos vendible.** ~*Steve Jobs* 
 
 	
